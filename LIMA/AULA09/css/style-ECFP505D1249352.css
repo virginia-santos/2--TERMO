@@ -1,0 +1,486 @@
+/* Reset e Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f3ebe4;
+    color: #2b1808;
+    line-height: 1.5;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* ================= CABEÇALHO ================= */
+body > header {
+    background-color: #4a2c0f;
+    color: #ffffff;
+    padding: 1.2rem 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+body > header > a {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #c59b5f;
+}
+
+body > header nav ul {
+    display: flex;
+    align-items: center;
+    gap: 1.8rem;
+}
+
+body > header nav li:last-child a {
+    background-color: #8c6239;
+    padding: 0.5rem 1.2rem;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+/* ================= SEÇÃO 1: BANNER (FUNDO CLARO) ================= */
+.banner {
+    background-color: #f3ebe4;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.banner-conteudo {
+    flex: 1 1 50%;
+    padding: 4rem 4% 4rem 8%;
+}
+
+.banner-conteudo p:first-child {
+    font-size: 0.9rem;
+    color: #8c6239;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.banner-conteudo h1 {
+    font-size: 2.5rem;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+}
+
+.banner-conteudo p:nth-of-type(2) {
+    color: #5c4332;
+    margin-bottom: 1.8rem;
+}
+
+.banner-conteudo a {
+    display: inline-block;
+    background-color: #9e6b43;
+    color: #ffffff;
+    padding: 0.7rem 1.8rem;
+    border-radius: 25px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: background-color 0.3s;
+}
+
+.banner-conteudo a:hover {
+    background-color: #7d5231;
+}
+
+.banner-imagem {
+    flex: 1 1 50%;
+    padding: 4rem 8% 4rem 4%;
+}
+
+.banner-imagem img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    background-color: #c59b5f;
+    border-radius: 16px;
+}
+
+/* ================= FAIXA SOBRE NÓS (FUNDO MARROM) ================= */
+.sobre-cabecalho,
+.banner > p,
+.banner > a {
+    width: 100%;
+    background-color: #9e6b43;
+    color: #ffffff;
+    padding-left: 8%;
+    padding-right: 8%;
+}
+
+.sobre-cabecalho {
+    padding-top: 3.5rem;
+}
+
+.sobre-cabecalho p {
+    font-size: 0.85rem;
+    opacity: 0.9;
+}
+
+.sobre-cabecalho h2 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.banner > p {
+    padding-bottom: 1.5rem;
+}
+
+.banner > a {
+    width: auto;
+    margin-left: 8%;
+    margin-bottom: 3.5rem;
+    padding: 0.7rem 1.8rem;
+    border-radius: 25px;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    display: inline-block;
+}
+
+/* ================= SEÇÃO 2: NOSSOS CAFÉS (FUNDO CLARO + GRID) ================= */
+.cafes {
+   background-color: #f3ebe4;
+    padding: 4.5rem 8%;
+    text-align: center;
+}
+
+.lista-cafes {
+     display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    align-items: stretch;
+}
+.lista-cafes li:not(:has(article)) {
+    display: none;
+}
+
+.lista-cafes li {
+    display: flex;
+}
+/* Oculta qualquer <li> vazio causado pela tag duplicada no seu HTML */
+.lista-cafes li:empty {
+    display: none;
+}
+
+.lista-cafes li {
+    display: flex;
+}
+
+.card-cafes {
+    width: 100%;
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding-bottom: 1.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.imagem-cafes {
+    width: 100%;
+    height: 180px;
+    background-color: #c59b5f;
+    border-radius: 12px 12px 0 0;
+    overflow: hidden;
+    margin-bottom: 1rem;
+}
+
+.imagem-cafes img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-cafes h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.4rem;
+    color: #2b1808;
+}
+
+.card-cafes p {
+    font-size: 0.9rem;
+    color: #6b5344;
+    padding: 0 1.2rem;
+    margin-bottom: 1.2rem;
+}
+
+.card-cafes strong {
+    border: 1px solid #c59b5f;
+    padding: 0.35rem 1.4rem;
+    border-radius: 6px;
+    color: #4a2c0f;
+}
+
+/* ================= SEÇÃO 3: NOSSO AMBIENTE (FUNDO MARROM ALTERNADO) ================= */
+.Ambiente {
+    background-color: #9e6b43; /* Cor alternada igual ao Sobre Nós */
+    color: #ffffff;
+    padding: 4.5rem 8%;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 3rem;
+}
+
+.ambiente-conteudo {
+    flex: 1;
+}
+
+.ambiente-conteudo p:first-child {
+    font-weight: bold;
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.ambiente-conteudo h2 {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #f3ebe4;
+    margin-bottom: 0.5rem;
+}
+
+.ambiente-conteudo p:nth-of-type(2) {
+    color: #f3ebe4;
+    opacity: 0.9;
+    margin-bottom: 1.8rem;
+}
+
+.ambiente-conteudo a {
+    display: inline-block;
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    padding: 0.7rem 1.8rem;
+    border-radius: 25px;
+    transition: all 0.3s;
+}
+
+.ambiente-conteudo a:hover {
+    background-color: #4a2c0f;
+    border-color: #4a2c0f;
+}
+
+.ambiente-imagem {
+    flex: 1;
+}
+
+.ambiente-imagem img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    background-color: #d9b88f;
+    border-radius: 16px;
+}
+
+/* ================= SEÇÃO 4: CONTATO (FUNDO CLARO ALTERNADO) ================= */
+.Contato {
+    background-color: #f3ebe4;
+    color: #2b1808;
+    padding: 4.5rem 8%;
+    display: flex;
+    justify-content: space-between;
+    gap: 3rem;
+}
+
+.contato-cabecalho {
+    flex: 1;
+}
+
+.contato-cabecalho h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+.contato-cabecalho p {
+    color: #5c4332;
+}
+
+.Contato form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.Contato label {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.Contato input,
+.Contato textarea {
+    width: 100%;
+    padding: 0.7rem;
+    background-color: #ffffff;
+    border: 1px solid #c59b5f;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.Contato textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.Contato button {
+    margin-top: 0.5rem;
+    padding: 0.8rem;
+    background-color: #9e6b43;
+    border: none;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 25px;
+    transition: background-color 0.3s;
+}
+
+.Contato button:hover {
+    background-color: #4a2c0f;
+}
+
+/* ================= RODAPÉ (FUNDO MARROM ESCURO) ================= */
+footer {
+    background-color: #4a2c0f;
+    color: #ffffff;
+    padding: 2.5rem 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+footer > p:first-child {
+    font-weight: bold;
+    font-size: 1.3rem;
+    color: #c59b5f;
+}
+
+footer nav ul {
+    display: flex;
+    gap: 1rem;
+}
+
+footer nav a {
+    display: block;
+    width: 36px;
+    height: 36px;
+    border: 1px solid #c59b5f;
+    border-radius: 50%;
+    transition: background-color 0.3s;
+}
+
+footer nav a:hover {
+    background-color: #c59b5f;
+}
+
+footer > p:last-child {
+    width: 100%;
+    text-align: center;
+    font-size: 0.85rem;
+    color: #d9b88f;
+    margin-top: 1.5rem;
+}
+
+/* ================= RESPONSIVIDADE ================= */
+@media (max-width: 768px) {
+    body > header,
+    .banner,
+    .Ambiente,
+    .Contato {
+        flex-direction: column;
+    }
+
+    .lista-cafes {
+        grid-template-columns: 1fr;
+    }
+}
+/* Seção inteira com o fundo marrom do layout */
+#Sobre {
+    background-color: #936645;
+    padding: 60px 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Divide em 2 colunas iguais */
+    align-items: center; /* Centraliza verticalmente */
+    gap: 50px; /* Espaço entre a imagem e o texto */
+}
+
+/* Container da imagem (fica na primeira coluna - esquerda) */
+.sobre-imagem {
+    grid-column: 1;
+    margin: 0;
+}
+
+/* Estilização da imagem com bordas arredondadas */
+.sobre-imagem img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover; /* Garante que a foto não fique esticada */
+    border-radius: 16px; /* Arredonda os cantos igual ao protótipo */
+    display: block;
+}
+
+/* Container do texto (fica na segunda coluna - direita) */
+.sobre-conteudo {
+    grid-column: 2;
+    color: #2b180a;
+}
+
+.sobre-conteudo h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #231206;
+}
+
+.sobre-conteudo p {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-bottom: 25px;
+    color: #3a2212;
+}
+
+/* Botão "saiba mais" arredondado */
+.btn-saiba-mais {
+    display: inline-block;
+    background-color: #7d5233;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 26px;
+    border-radius: 25px;
+    font-size: 0.9rem;
+    transition: background 0.3s;
+}
+
+.btn-saiba-mais:hover {
+    background-color: #5c3a21;
+}
+
+/* Responsividade para celulares */
+@media (max-width: 768px) {
+    #Sobre {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .sobre-imagem,
+    .sobre-conteudo {
+        grid-column: 1;
+    }
+}
